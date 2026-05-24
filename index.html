@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DecodeLabs Frontend Development - Project 1: Static Webpage Design. Learn semantic HTML, CSS architecture, and visual design fundamentals." />
+  <title>DecodeLabs — Frontend Development · Project 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="site-header" role="banner">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="DecodeLabs Home">
+        <span class="logo__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo__name">DecodeLabs</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav__list" role="list">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#concepts" class="nav__link">Concepts</a></li>
+          <li><a href="#checklist" class="nav__link">Checklist</a></li>
+          <li><a href="#contact" class="nav__link nav__link--cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__inner">
+        <div class="hero__badge" aria-label="Batch 2026">
+          <span class="badge__pill">Batch 2026</span>
+          <span class="badge__dot" aria-hidden="true"></span>
+          <span class="badge__text">Industrial Training Kit</span>
+        </div>
+        <h1 id="hero-heading" class="hero__title">
+          Frontend<br />
+          <em>Development</em>
+        </h1>
+        <p class="hero__sub">Project 1 · Static Webpage Design</p>
+        <p class="hero__desc">
+          Master the fundamental relationship between <strong>content and style</strong>.
+          Before dynamic apps, you must command semantic integrity — the art of crafting
+          a clean, readable layout through pure markup and styling logic.
+        </p>
+        <div class="hero__actions">
+          <a href="#concepts" class="btn btn--primary">Explore Concepts</a>
+          <a href="#checklist" class="btn btn--ghost">View Checklist</a>
+        </div>
+        <div class="hero__stats" aria-label="Project stats">
+          <div class="stat">
+            <span class="stat__num">01</span>
+            <span class="stat__label">Project Phase</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">6</span>
+            <span class="stat__label">Core Skills</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">∞</span>
+            <span class="stat__label">Possibilities</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="blueprint">
+          <div class="bp__header">HEADER · <code>100vw × 80px</code></div>
+          <div class="bp__hero">
+            <span>HERO SECTION</span>
+            <code>.hero-container</code>
+          </div>
+          <div class="bp__grid">
+            <div class="bp__card"></div>
+            <div class="bp__card"></div>
+            <div class="bp__card"></div>
+          </div>
+          <div class="bp__footer">FOOTER · <code>400px</code></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT / WELCOME ========== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container about__inner">
+        <div class="about__text">
+          <span class="section-label" aria-hidden="true">— Welcome to the Team 🚀</span>
+          <h2 id="about-heading" class="section-title">
+            Semantic Integrity<br />Over Everything
+          </h2>
+          <p class="about__body">
+            Step into the role of a Frontend Developer at DecodeLabs. This isn't about
+            complex animations — it's about building a <strong>digital foundation</strong>
+            that presents information with absolute clarity. Structure first. Style second.
+          </p>
+          <div class="about__rules">
+            <div class="rule-card">
+              <span class="rule-card__icon" aria-hidden="true">📐</span>
+              <div>
+                <h3 class="rule-card__title">Structure First</h3>
+                <p class="rule-card__body">Define your Information Architecture before writing a single line of code.</p>
+              </div>
+            </div>
+            <div class="rule-card">
+              <span class="rule-card__icon" aria-hidden="true">🎨</span>
+              <div>
+                <h3 class="rule-card__title">Style Second</h3>
+                <p class="rule-card__body">CSS lives in external files only. No inline styles — ever.</p>
+              </div>
+            </div>
+            <div class="rule-card">
+              <span class="rule-card__icon" aria-hidden="true">✅</span>
+              <div>
+                <h3 class="rule-card__title">Validate Always</h3>
+                <p class="rule-card__body">Code does not ship until it passes the W3C Quality Gate.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="about__qualification" aria-labelledby="qual-heading">
+          <div class="qual-card">
+            <div class="qual-card__header">
+              <span class="qual-card__icon" aria-hidden="true">🛡</span>
+              <h3 id="qual-heading" class="qual-card__title">Earn Your Badge</h3>
+            </div>
+            <ul class="qual-list" role="list">
+              <li class="qual-list__item">
+                <span class="qual-list__marker" aria-hidden="true">→</span>
+                Complete Project 1 to unlock next week's projects
+              </li>
+              <li class="qual-list__item">
+                <span class="qual-list__marker" aria-hidden="true">→</span>
+                All projects verified for quality before approval
+              </li>
+              <li class="qual-list__item">
+                <span class="qual-list__marker" aria-hidden="true">→</span>
+                Project 1 is mandatory for every intern — no exceptions
+              </li>
+            </ul>
+            <div class="qual-card__badge" aria-label="Approved badge">APPROVED ✓</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========== CONCEPTS GRID ========== -->
+    <section class="concepts section" id="concepts" aria-labelledby="concepts-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">— Core Concepts</span>
+          <h2 id="concepts-heading" class="section-title">The Engineering Mindset</h2>
+          <p class="section-desc">Six principles that separate professional developers from beginners.</p>
+        </header>
+
+        <div class="concepts-grid">
+
+          <article class="concept-card concept-card--wide" aria-labelledby="ipo-heading">
+            <div class="concept-card__tag">IPO Model</div>
+            <h3 id="ipo-heading" class="concept-card__title">The Engineering Process</h3>
+            <p class="concept-card__body">Debug by isolating the stage. Corrupted Input → Logical Error → Rendering Failure. Every frontend problem lives in one of these three zones.</p>
+            <div class="ipo-flow" aria-label="Input Process Output flow diagram" role="img">
+              <div class="ipo-step">
+                <span class="ipo-step__icon" aria-hidden="true">📦</span>
+                <strong>INPUT</strong>
+                <small>Assets, Icons, Text</small>
+              </div>
+              <span class="ipo-arrow" aria-hidden="true">→</span>
+              <div class="ipo-step ipo-step--active">
+                <span class="ipo-step__icon" aria-hidden="true">⚙️</span>
+                <strong>PROCESS</strong>
+                <small>CSS Box Model</small>
+              </div>
+              <span class="ipo-arrow" aria-hidden="true">→</span>
+              <div class="ipo-step">
+                <span class="ipo-step__icon" aria-hidden="true">🖥</span>
+                <strong>OUTPUT</strong>
+                <small>Pixel-Perfect View</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="concept-card" aria-labelledby="semantic-heading">
+            <div class="concept-card__tag">HTML</div>
+            <h3 id="semantic-heading" class="concept-card__title">Semantic DOM</h3>
+            <p class="concept-card__body">Replace "div soup" with meaningful landmarks. Machines, screen readers, and search engines all depend on it.</p>
+            <div class="code-snippet" role="img" aria-label="Semantic HTML structure example">
+              <code>&lt;header&gt;</code>
+              <code class="indent-1">&lt;nav&gt; … &lt;/nav&gt;</code>
+              <code>&lt;/header&gt;</code>
+              <code>&lt;main&gt;</code>
+              <code class="indent-1">&lt;article&gt; … &lt;/article&gt;</code>
+              <code class="indent-1">&lt;aside&gt; … &lt;/aside&gt;</code>
+              <code>&lt;/main&gt;</code>
+              <code>&lt;footer&gt; … &lt;/footer&gt;</code>
+            </div>
+          </article>
+
+          <article class="concept-card" aria-labelledby="ia-heading">
+            <div class="concept-card__tag">Architecture</div>
+            <h3 id="ia-heading" class="concept-card__title">IA: Structure Before Code</h3>
+            <p class="concept-card__body">Information Architecture is the art of organizing for findability. Entropy → Order. Chaos becomes structure.</p>
+            <div class="ia-visual" role="img" aria-label="Information architecture hierarchy from root to leaf nodes">
+              <div class="ia-node ia-node--root">ROOT</div>
+              <div class="ia-row">
+                <div class="ia-node">Section A</div>
+                <div class="ia-node">Section B</div>
+                <div class="ia-node">Section C</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="concept-card" aria-labelledby="dry-heading">
+            <div class="concept-card__tag">CSS · BEM</div>
+            <h3 id="dry-heading" class="concept-card__title">The DRY Principle</h3>
+            <p class="concept-card__body">Don't Repeat Yourself. A component defined once, used everywhere. Modular styling via BEM naming.</p>
+            <div class="code-snippet" role="img" aria-label="BEM CSS example">
+              <code><span class="tok-sel">.button</span> {</code>
+              <code class="indent-1"><span class="tok-prop">padding</span>: 1rem;</code>
+              <code class="indent-1"><span class="tok-prop">border-radius</span>: 4px;</code>
+              <code>}</code>
+              <code><span class="tok-sel">.button--primary</span> {</code>
+              <code class="indent-1"><span class="tok-prop">background</span>: <span class="tok-val">var(--accent)</span>;</code>
+              <code>}</code>
+            </div>
+          </article>
+
+          <article class="concept-card" aria-labelledby="layout-heading">
+            <div class="concept-card__tag">Layout</div>
+            <h3 id="layout-heading" class="concept-card__title">Grid + Flexbox</h3>
+            <p class="concept-card__body">CSS Grid for 2D macro page structure. Flexbox for 1D micro component alignment. Use the right tool for the right job.</p>
+            <div class="layout-visual" aria-label="Layout diagram showing grid and flexbox zones" role="img">
+              <div class="lv__grid">
+                <div class="lv__flex">
+                  <div class="lv__logo"></div>
+                  <div class="lv__nav-item"></div>
+                  <div class="lv__nav-item"></div>
+                  <div class="lv__nav-item"></div>
+                </div>
+                <div class="lv__content"></div>
+                <div class="lv__sidebar"></div>
+              </div>
+              <div class="lv__label lv__label--grid">CSS GRID →</div>
+              <div class="lv__label lv__label--flex">← FLEXBOX</div>
+            </div>
+          </article>
+
+          <article class="concept-card concept-card--dark" aria-labelledby="a11y-heading">
+            <div class="concept-card__tag concept-card__tag--light">A11Y</div>
+            <h3 id="a11y-heading" class="concept-card__title">Accessibility Standards</h3>
+            <p class="concept-card__body">Non-negotiable. The web must be perceivable by all users and assistive technologies.</p>
+            <ul class="a11y-list" role="list">
+              <li class="a11y-list__item">
+                <span class="a11y-list__key">ALT TEXT</span>
+                Data description required on all images
+              </li>
+              <li class="a11y-list__item">
+                <span class="a11y-list__key">CONTRAST</span>
+                Minimum 4.5:1 ratio — passing standard
+              </li>
+              <li class="a11y-list__item">
+                <span class="a11y-list__key">LABELS</span>
+                Accessible name required on all controls
+              </li>
+              <li class="a11y-list__item">
+                <span class="a11y-list__key">HEADINGS</span>
+                One &lt;h1&gt; per page. Never skip levels.
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== QUALITY GATE / CHECKLIST ========== -->
+    <section class="checklist section" id="checklist" aria-labelledby="checklist-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-label" aria-hidden="true">— Flight Checklist</span>
+          <h2 id="checklist-heading" class="section-title">Project 1 Requirements</h2>
+          <p class="section-desc">Code does not ship until it passes every inspection. Zero shortcuts.</p>
+        </header>
+
+        <div class="checklist__inner">
+          <ol class="check-list" role="list" aria-label="Project requirements checklist">
+            <li class="check-item">
+              <span class="check-item__num" aria-hidden="true">01</span>
+              <div class="check-item__content">
+                <h3 class="check-item__key">IA</h3>
+                <p class="check-item__desc">Logical sitemap defined <em>before</em> writing code. Structure precedes syntax.</p>
+              </div>
+              <span class="check-item__tag" aria-label="Required">Required</span>
+            </li>
+            <li class="check-item">
+              <span class="check-item__num" aria-hidden="true">02</span>
+              <div class="check-item__content">
+                <h3 class="check-item__key">HTML Semantics</h3>
+                <p class="check-item__desc">Semantic tags: &lt;header&gt;, &lt;main&gt;, &lt;footer&gt;, &lt;nav&gt;, &lt;article&gt;, &lt;aside&gt;. One &lt;h1&gt; only.</p>
+              </div>
+              <span class="check-item__tag" aria-label="Required">Required</span>
+            </li>
+            <li class="check-item">
+              <span class="check-item__num" aria-hidden="true">03</span>
+              <div class="check-item__content">
+                <h3 class="check-item__key">CSS Engineering</h3>
+                <p class="check-item__desc">External stylesheet only. DRY principle applied. No IDs for styling. BEM naming convention.</p>
+              </div>
+              <span class="check-item__tag" aria-label="Required">Required</span>
+            </li>
+            <li class="check-item">
+              <span class="check-item__num" aria-hidden="true">04</span>
+              <div class="check-item__content">
+                <h3 class="check-item__key">Layout System</h3>
+                <p class="check-item__desc">Grid for macro page structure. Flexbox for micro component alignment. Right tool for right job.</p>
+              </div>
+              <span class="check-item__tag" aria-label="Required">Required</span>
+            </li>
+            <li class="check-item">
+              <span class="check-item__num" aria-hidden="true">05</span>
+              <div class="check-item__content">
+                <h3 class="check-item__key">Assets</h3>
+                <p class="check-item__desc">AVIF/WebP formats with explicit width and height attributes to prevent Cumulative Layout Shift.</p>
+              </div>
+              <span class="check-item__tag" aria-label="Required">Required</span>
+            </li>
+            <li class="check-item">
+              <span class="check-item__num" aria-hidden="true">06</span>
+              <div class="check-item__content">
+                <h3 class="check-item__key">Validation</h3>
+                <p class="check-item__desc">Pass W3C Validator with zero errors. Pass Lighthouse Audit. Semantic audit for proper landmarks.</p>
+              </div>
+              <span class="check-item__tag" aria-label="Required">Required</span>
+            </li>
+          </ol>
+
+          <aside class="quality-gate" aria-labelledby="qg-heading">
+            <h3 id="qg-heading" class="quality-gate__title">The Quality Gate</h3>
+            <p class="quality-gate__sub">Three mandatory audits before production:</p>
+            <div class="qg-audit">
+              <span class="qg-audit__num" aria-hidden="true">1</span>
+              <div>
+                <strong>W3C Validation</strong>
+                <p>Zero errors allowed.</p>
+              </div>
+            </div>
+            <div class="qg-audit">
+              <span class="qg-audit__num" aria-hidden="true">2</span>
+              <div>
+                <strong>Semantic Audit</strong>
+                <p>Proper landmarks verified.</p>
+              </div>
+            </div>
+            <div class="qg-audit">
+              <span class="qg-audit__num" aria-hidden="true">3</span>
+              <div>
+                <strong>Visual Regression</strong>
+                <p>Pixel-perfect match to design.</p>
+              </div>
+            </div>
+            <div class="qg-stamp" aria-label="Approved">APPROVED ✓</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MANDATE / CTA ========== -->
+    <section class="mandate section" aria-labelledby="mandate-heading">
+      <div class="container mandate__inner">
+        <blockquote class="mandate__quote" cite="DecodeLabs Engineering Foundations">
+          <h2 id="mandate-heading" class="mandate__text">
+            "Build it well, for the frontend is the only part of the system the world will ever see."
+          </h2>
+          <footer class="mandate__attr">
+            <cite>DecodeLabs · Engineering Foundations</cite>
+          </footer>
+        </blockquote>
+        <p class="mandate__cta-text">Your journey begins with the very first tag you open today.</p>
+        <a href="#concepts" class="btn btn--primary btn--large">Start Building →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" id="contact" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo__name">DecodeLabs</span>
+        <p class="footer__tagline">Powering the next generation of frontend developers.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <h3 class="footer__nav-title">Quick Links</h3>
+        <ul role="list">
+          <li><a href="#about">About Project</a></li>
+          <li><a href="#concepts">Core Concepts</a></li>
+          <li><a href="#checklist">Requirements</a></li>
+        </ul>
+      </nav>
+      <address class="footer__contact">
+        <h3 class="footer__nav-title">Contact</h3>
+        <a href="tel:+918933006408">+91 89330 06408</a>
+        <a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a>
+        <a href="https://www.decodelabs.tech" target="_blank" rel="noopener noreferrer">www.decodelabs.tech</a>
+        <p>Greater Lucknow, India</p>
+      </address>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 DecodeLabs · Batch 2026 · Industrial Training Kit · Powered by DecodeLabs</p>
+    </div>
+  </footer>
+
+</body>
+</html>
